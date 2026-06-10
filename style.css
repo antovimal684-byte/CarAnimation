@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+    overflow-x:hidden;
+}
+
+.bg-glow{
+    position:fixed;
+    width:700px;
+    height:700px;
+    background:red;
+    border-radius:50%;
+    filter:blur(220px);
+    opacity:.25;
+    top:10%;
+    left:20%;
+    z-index:-1;
+    animation:moveGlow 10s infinite alternate;
+}
+
+@keyframes moveGlow{
+    from{
+        transform:translateX(-200px);
+    }
+
+    to{
+        transform:translateX(250px);
+    }
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.title{
+    font-size:120px;
+    font-weight:900;
+    letter-spacing:10px;
+    text-align:center;
+
+    text-shadow:
+    0 0 10px white,
+    0 0 20px white,
+    0 0 40px red,
+    0 0 80px red;
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:24px;
+    opacity:.8;
+}
+
+.car{
+    width:900px;
+    max-width:90%;
+    margin-top:40px;
+    border-radius:20px;
+
+    box-shadow:
+    0 0 30px rgba(255,0,0,.5);
+}
+
+.specs{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:25px;
+}
+
+.spec-title{
+    font-size:70px;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 30px red;
+}
+
+.card{
+    width:420px;
+    max-width:90%;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    text-align:center;
+
+    font-size:24px;
+
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+
+    box-shadow:
+    0 0 20px red,
+    0 0 40px red;
+}
+
+.final{
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+}
+
+.final h1{
+    font-size:90px;
+
+    text-shadow:
+    0 0 10px white,
+    0 0 40px red;
+}
+
+.final p{
+    margin-top:20px;
+    font-size:25px;
+}
